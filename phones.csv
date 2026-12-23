@@ -1,0 +1,9 @@
+brand,model,price
+Apple,iPhone 15,799
+ Samsung , Galaxy S24 , 849
+OnePlus,OnePlus 12,699
+Google,Pixel 8,599
+Apple,iPhone 15,799
+,Unknown Phone,199
+Nokia,Nokia G22,not_available
+Xiaomi,Redmi Note 13,0python loader.py --csv phones.csv
